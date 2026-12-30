@@ -31,7 +31,7 @@ Voici is split between two Python packages:
 ```yml
 name: my-dashboard-env
 channels:
-  - https://prefix.dev/emscripten-forge-4x
+  - https://prefix.dev/emscripten-forge/6x
   - https://prefix.dev/conda-forge
 dependencies:
   - xeus-python

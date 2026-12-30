@@ -34,7 +34,7 @@ For a Python dashboard with widgets, you can start with this file.
 ```yaml
 name: voici
 channels:
-  - https://prefix.dev/emscripten-forge-4x
+  - https://prefix.dev/emscripten-forge/6x
   - https://prefix.dev/conda-forge
 dependencies:
   - xeus-python

@@ -33,7 +33,7 @@ classifiers = [
 ]
 dependencies = [
     "voici-core",
-    "jupyterlite-xeus>=7.1.2,<8",
+    "jupyterlite-xeus>=7.1.2,<9",
 ]
 dynamic = [
     "version",
